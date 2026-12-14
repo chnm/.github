@@ -124,6 +124,7 @@ hurricanearchive.org
 journalofdigitalhumanities.org
 legalmodernism.org
 chambers.legalmodernism.org
+dev.legalmodernism.org
 mallhistory.org
 maritime-asia.org
 mathhumanists.org
