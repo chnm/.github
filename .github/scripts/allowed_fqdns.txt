@@ -42,6 +42,7 @@ games.rrchnm.org
 1665plague.rrchnm.org
 1812shipping.rrchnm.org
 illuminated.rrchnm.org
+transatlanticencounters.rrchnm.org
 
 # --- apiary (rrchnm.org) ---
 dev.apiary.rrchnm.org
